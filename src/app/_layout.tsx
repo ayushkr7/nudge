@@ -43,8 +43,8 @@ export default function Layout() {
   const fontsDone = fontsLoaded || !!fontError;
 
   const start = () => {
-    setFailed(false);
     load()
+      .then(() => setFailed(false))
       .then(() => setUpNotifications().then(refresh).catch((e) => console.warn('Notifications are unavailable', e)))
       .catch((e) => { console.warn(e); setFailed(true); });
   };

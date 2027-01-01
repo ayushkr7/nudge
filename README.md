@@ -1,6 +1,23 @@
 # Nudge
 
-Notes that keep coming back during your working hours and ask one question: are you on track, or have you drifted? Everything stays on the phone. See [PRD.md](PRD.md) for the full plan.
+Notes that keep coming back during your working hours and ask one question: are you on track, or have you drifted? Everything stays on the phone.
+
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/notes.png" width="240" alt="Your notes and the next reminder"><br>Your notes and the next reminder</td>
+    <td align="center"><img src="docs/screenshots/edit-note.png" width="240" alt="Choosing when a note comes back"><br>Choosing when a note comes back</td>
+    <td align="center"><img src="docs/screenshots/reminder.png" width="240" alt="The question a reminder asks"><br>The question a reminder asks</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/way-back.png" width="240" alt="Way back, after you drift"><br>Way back, after you drift</td>
+    <td align="center"><img src="docs/screenshots/pattern.png" width="240" alt="When you drift most"><br>When you drift most</td>
+    <td align="center"><img src="docs/screenshots/notes-dark.png" width="240" alt="Dark mode"><br>Dark mode</td>
+  </tr>
+</table>
+
+Taken from the web version at phone size, with sample notes.
 
 ## Run it
 
